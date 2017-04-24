@@ -1,1 +1,1 @@
-Welcome to the graphANNIS wiki!
+There is no content yet.
